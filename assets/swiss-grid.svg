@@ -21,18 +21,13 @@
   </g>
 
   <!-- Head rule, full measure, heavy. -->
-  <rect x="72" y="42" width="1056" height="6" fill="#0f0f0f"/>
-
   <g font-family="'Helvetica Neue', Helvetica, Arial, 'Inter', system-ui, sans-serif">
-    <!-- running head, columns 1-4 and 9-12 -->
-    <text x="72" y="66" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#6d6a63" letter-spacing="2" data-slot="tagline" data-max="32" data-case="upper">全栈开发者</text>
-    <text x="1128" y="66" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#6d6a63" letter-spacing="2"><tspan data-slot="location" data-max="16" data-case="upper">广州</tspan> · <tspan data-slot="year" data-max="8">MMXXVI</tspan></text>
 
     <!-- Name: columns 1–7, set to the baseline at 240. -->
     <text x="66" y="236" font-size="180" font-weight="700" letter-spacing="-9"><tspan fill="#df5a66" data-slot="name_first" data-max="5">Ful</tspan><tspan fill="#df5a66" data-slot="name_last" data-max="4">Jack</tspan></text>
 
     <!-- Statement: columns 9–12, ragged right, top-aligned to the 156 baseline. -->
-    <text x="864" y="106" font-size="17" font-weight="500" fill="#0f0f0f" data-slot="statement_line_one" data-max="32">AI 增强的个人开发者主页</text>
+    <text x="864" y="106" font-size="17" font-weight="500" fill="#0f0f0f" data-slot="statement_line_one" data-max="32">个人开发者主页，</text>
     <text x="864" y="130" font-size="17" font-weight="500" fill="#0f0f0f" data-slot="statement_line_two" data-max="28">从后端到部署，</text>
     <text x="864" y="154" font-size="17" font-weight="500" fill="#0f0f0f" data-slot="statement_line_three" data-max="29">一个人全部做完。</text>
     <rect x="864" y="176" width="44" height="4" fill="#df5a66"/>
