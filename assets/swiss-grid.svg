@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Fuljack — 全栈开发者，十二栏网格与单一红色强调">
+  <title>Fuljack — 全栈开发者</title>
+  <desc>Fuljack，全栈开发者。十二栏网格外显，单一红色强调。</desc>
+  <defs>
+    <!-- Twelve columns across a 1056 measure: 72 gutter, 76 column, 24 gap.
+         Drawn at 6% so the structure is legible without competing. -->
+    <pattern id="sg-col" x="72" y="0" width="88" height="420" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="76" height="420" fill="#0f0f0f" opacity="0.055"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="420" fill="#f2f0eb"/>
+  <rect x="72" y="0" width="1056" height="420" fill="url(#sg-col)"/>
+
+  <!-- Baselines. A Swiss layout is a grid in both directions. -->
+  <g stroke="#0f0f0f" opacity="0.09">
+    <line x1="72" y1="72" x2="1128" y2="72"/>
+    <line x1="72" y1="156" x2="1128" y2="156"/>
+    <line x1="72" y1="240" x2="1128" y2="240"/>
+    <line x1="72" y1="324" x2="1128" y2="324"/>
+  </g>
+
+  <!-- Head rule, full measure, heavy. -->
+  <rect x="72" y="42" width="1056" height="6" fill="#0f0f0f"/>
+
+  <g font-family="'Helvetica Neue', Helvetica, Arial, 'Inter', system-ui, sans-serif">
+    <!-- running head, columns 1-4 and 9-12 -->
+    <text x="72" y="66" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#6d6a63" letter-spacing="2" data-slot="tagline" data-max="32" data-case="upper">全栈开发者</text>
+    <text x="1128" y="66" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#6d6a63" letter-spacing="2"><tspan data-slot="location" data-max="16" data-case="upper">广州</tspan> · <tspan data-slot="year" data-max="8">MMXXVI</tspan></text>
+
+    <!-- Name: columns 1–7, set to the baseline at 240. -->
+    <text x="66" y="236" font-size="180" font-weight="700" letter-spacing="-9"><tspan fill="#df5a66" data-slot="name_first" data-max="5">Ful</tspan><tspan fill="#df5a66" data-slot="name_last" data-max="4">Jack</tspan></text>
+
+    <!-- Statement: columns 9–12, ragged right, top-aligned to the 156 baseline. -->
+    <text x="864" y="106" font-size="17" font-weight="500" fill="#0f0f0f" data-slot="statement_line_one" data-max="32">AI 增强的个人开发者主页</text>
+    <text x="864" y="130" font-size="17" font-weight="500" fill="#0f0f0f" data-slot="statement_line_two" data-max="28">从后端到部署，</text>
+    <text x="864" y="154" font-size="17" font-weight="500" fill="#0f0f0f" data-slot="statement_line_three" data-max="29">一个人全部做完。</text>
+    <rect x="864" y="176" width="44" height="4" fill="#df5a66"/>
+
+    <!-- Index row, one entry per three columns, on the 324 baseline. -->
+    <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11">
+      <text x="72" y="290" fill="#6d6a63" letter-spacing="3">01</text>
+      <text x="72" y="312" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f0f0f" data-slot="index_one_title" data-max="26">AI-Tech-Community</text>
+      <text x="72" y="334" fill="#6d6a63" data-slot="index_one_note" data-max="36">spring boot · vite · nginx · redis</text>
+
+      <text x="336" y="290" fill="#6d6a63" letter-spacing="3">02</text>
+      <text x="336" y="312" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f0f0f" data-slot="index_two_title" data-max="26">全栈开发</text>
+      <text x="336" y="334" fill="#6d6a63" data-slot="index_two_note" data-max="36">后端 · 前端 · 部署</text>
+
+      <text x="600" y="290" fill="#6d6a63" letter-spacing="3">03</text>
+      <text x="600" y="312" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f0f0f" data-slot="index_three_title" data-max="26">自建基础设施</text>
+      <text x="600" y="334" fill="#6d6a63" data-slot="index_three_note" data-max="36">docker · nginx · redis</text>
+
+      <text x="864" y="290" fill="#6d6a63" letter-spacing="3">04</text>
+      <text x="864" y="312" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f0f0f" data-slot="index_four_title" data-max="26">取舍与笔记</text>
+      <text x="864" y="334" fill="#6d6a63" data-slot="index_four_note" data-max="36">构建日志 · 决策</text>
+    </g>
+
+    <!-- Foot rule and colophon -->
+    <rect x="72" y="366" width="1056" height="1.5" fill="#0f0f0f"/>
+    <text x="72" y="390" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#6d6a63" letter-spacing="2">12 栏 · 88 单位 · 24 间距</text>
+    <text x="1128" y="390" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" fill="#6d6a63" letter-spacing="3"><tspan data-slot="website" data-max="24" data-case="upper">GITHUB.COM/FULJACK</tspan></text>
+  </g>
+</svg>
